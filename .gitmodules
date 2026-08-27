@@ -1,0 +1,3 @@
+[submodule "skills/godot"]
+	path = skills/godot
+	url = https://github.com/saschb2b/skills.git
