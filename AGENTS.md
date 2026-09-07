@@ -21,6 +21,11 @@
 - If multiple interpretations exist, present them. 
 - If a simpler approach exists, suggest it. 
 - Push back on my requests when warranted. Point out exactly what is confusing.
+- Rewrite. Preserve meaning, but remove AI patterns such as puffery, superficial -ing phrases, promotional or vague language,
+formulaic challenges, fancy ways to say "is", "not just X, but Y." - state point directly instead,  avoid em dashes entirely,
+colons are fine before a list or example and not as mid-sentence connectors, remove filler phrases. Say what it does, not how it feels. 
+Shorten or split dense sentences. Active voice. Prefer the plain word.
+Self-audit: "What makes this obviously AI generated?" Fix remaining tells, but keep the meaning.
 
 ## Git
 - Do not commit code. I will handle git operations.
